@@ -1,1 +1,24 @@
-Welcome to the pantone-colors wiki!
+[Welcome to the pantone-colors wiki!](https://github.com/barionleg/pantone-colors/wiki/Home/)
+
+
+
+# EXAMPLE: SAAMI FLAGg
+
+
+<img width="806" height="599" alt="image" src="https://github.com/user-attachments/assets/1966d8fa-8d7a-4e5c-9c9b-898df41ee01d" />
+
+
+The official yellow colour is Pantone 116C, which corresponds fairly accurately to the digital colours:  R:255  G:206  B:0  C:1  M:18  Y:100  K:0   
+
+The official blue colour is Pantone 286C, which corresponds fairly accurately to the digital colours:  R:0  G:53  B:173 C:100  M:83  Y:6  K:2   
+
+The official green colour is Pantone 356C, which corresponds fairly accurately to the digital colours: R:0  G:114  B:41 C:100  M:28  Y:100  K:19   
+
+The official red colour is Pantone 485C, which corresponds fairly accurately to the digital colours: R:220  G:36  B:31  C:8  M:98  Y:100  K:1
+
+<img width="800" height="645" alt="Samisk_flag_info" src="https://github.com/user-attachments/assets/3e63ae51-9439-4e26-a645-74cf76bbfba0" />
+
+
+HARmoNiClick QµAИтØ₽ㅎ Pi qpi ☰ 3.142857142857143  RemembæreЯ: barionleg ComPoSARC Aibolem i.C.
+
+20251209_11:04
