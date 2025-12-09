@@ -37,7 +37,7 @@ ___
 
 Röd sidan är 255 pixels 
 
-<img width="870" height="621" alt="image" src="https://github.com/user-attachments/assets/a5efe0df-c5d4-4577-9db7-e39d44d9043e" />
+<img width="878" height="615" alt="image" src="https://github.com/user-attachments/assets/cb4398a9-dd81-4902-8b19-c05ab30267c7" />
 
 
 
